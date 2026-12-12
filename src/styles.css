@@ -1,0 +1,104 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #070c14;
+  --color-fg: #e8e4da;
+  --color-muted: #8d948a;
+  --color-accent: #3ee0c5;
+  --color-line: #1e2a24;
+  --font-sans: "Outfit", system-ui, sans-serif;
+  --font-display: "Fraunces", Georgia, serif;
+}
+
+@layer base {
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  html,
+  body {
+    background: var(--color-bg);
+    color: var(--color-fg);
+    font-family: var(--font-sans);
+  }
+
+  html {
+    scroll-snap-type: y mandatory;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+}
+
+.display-name {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 500;
+  font-size: clamp(2.8rem, 7vw, 5.6rem);
+  line-height: 0.9;
+  letter-spacing: -0.035em;
+}
+
+.kicker {
+  font-size: 0.72rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  font-weight: 500;
+}
+
+.emit-word {
+  position: absolute;
+  left: 77%;
+  top: 33%;
+  font-size: 0.68rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+  white-space: nowrap;
+  pointer-events: none;
+  will-change: transform, opacity;
+}
+
+.filmstrip {
+  scrollbar-width: none;
+}
+
+.filmstrip::-webkit-scrollbar {
+  display: none;
+}
+
+.glyph-draw path,
+.glyph-draw circle,
+.glyph-draw line,
+.glyph-draw polyline,
+.glyph-draw ellipse,
+.glyph-draw rect {
+  stroke-dasharray: 80;
+  stroke-dashoffset: 80;
+  animation: glyph-draw 680ms cubic-bezier(0.2, 0, 0, 1) forwards;
+}
+
+@keyframes glyph-draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-snap-type: none;
+  }
+
+  .glyph-draw path,
+  .glyph-draw circle,
+  .glyph-draw line,
+  .glyph-draw polyline,
+  .glyph-draw ellipse,
+  .glyph-draw rect {
+    animation: none;
+    stroke-dashoffset: 0;
+  }
+}
