@@ -1,14 +1,14 @@
 # EKTAI FinOS
 
-A financial operating system, told as one scrolling filament.
+The operating system for money. A desktop of apps, and a full page for each one.
 
-Banks, wallets, markets, and insurers stay separate rooms. FinOS is the corridor: identity, risk, and settlement written once, then borrowed by every product.
+EKTAI FinOS is not a bank, an insurer, or an exchange. Those institutions keep their role. This is the system they can share: one identity, the assets you allow, and one record.
 
-Scroll. Each product leaves the line — a name, one sentence, and how it sits on the kernel. The strip along the bottom jumps to any of them.
+## Apps
 
-## Products
+Pay, Global, Exchange, Asset, Bank, Treasury, Finverse, Business, Credit, Insure, AI, Learn, Identity, FinOS, Connect, Quantum.
 
-FinOS, Pay, Asset, Bank, Exchange, Business, AI, Insure, Credit, Global, Finverse, Identity, Connect, Treasury, Learn, Quantum.
+Quantum is reserved. It is not a product you can use.
 
 ## Run
 
