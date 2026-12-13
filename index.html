@@ -1,22 +1,176 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#070C14" />
-    <title>EKTAI FinOS</title>
-    <meta
-      name="description"
-      content="EKTAI FinOS is the operating system for money. One identity, the assets you allow, and a desktop of apps for paying, banking, and the company."
-    />
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;1,9..144,500&family=Outfit:wght@300;400;500&display=swap"
-    />
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>EKTAI FinOS — The operating system for money</title>
+<meta name="claude:search" content="Product landing page for EKTAI FinOS, a financial operating system for Bangladesh. It shows an interactive app dock with phone mockups for Pay, Asset, Bank, Business, AI and Identity, plus a tap-to-pay demo, a 16-product ecosystem grid and a layered architecture diagram. Dark, glassy fintech look similar to Revolut or Apple Pay pages.">
+<meta name="description" content="EKTAI FinOS is the operating system for money. One identity, the assets you allow, and a desktop of apps for paying, banking, and the company.">
+<meta name="theme-color" content="#07120E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#07120E;--bg2:#0D1F18;--card:#11271F;--tx:#EDF6F0;--mu:#8FA89B;--bd:rgba(255,255,255,.09);--cy:#2EE59D;--te:#9BF06B;--ink:#052016;--g:linear-gradient(135deg,#2EE59D,#9BF06B)}
+@media(prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#F2F7F3;--bg2:#E4EFE7;--card:#fff;--tx:#0A1F17;--mu:#55695E;--bd:rgba(10,22,40,.1)}}
+:root[data-theme="dark"]{--bg:#07120E}
+*{margin:0;padding:0;box-sizing:border-box}
+:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{background:var(--bg);color:var(--tx);font-family:-apple-system,BlinkMacSystemFont,"Inter","Segoe UI",Roboto,sans-serif;line-height:1.55;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.w{max-width:1120px;margin:0 auto;padding:0 22px}
+.gt{background:var(--g);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+header{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;z-index:50;backdrop-filter:blur(18px);background:color-mix(in srgb,var(--bg) 70%,transparent);border-bottom:1px solid var(--bd)}
+header .w{display:flex;align-items:center;justify-content:space-between;height:60px}
+.lg{font-weight:800;letter-spacing:-.5px;display:flex;gap:9px;align-items:center}
+nav{display:flex;gap:26px;font-size:.9rem;color:var(--mu)}nav a:hover{color:var(--tx)}
+.btn{display:inline-block;background:var(--g);color:var(--ink);font-weight:700;padding:12px 22px;border-radius:99px;font-size:.95rem;transition:.2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(46,229,157,.35)}
+.btn.o{background:none;color:var(--tx);border:1px solid var(--bd)}
+section{padding:110px 0;position:relative}
+.eb{color:var(--cy);font-weight:700;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;margin-bottom:14px}
+h1,h2,.big,#dn,.lg{font-family:"Bricolage Grotesque",-apple-system,"Segoe UI",sans-serif}h1,h2{letter-spacing:-.045em;line-height:1.02;font-weight:800}
+h1{font-size:clamp(2.8rem,8vw,6rem)}h2{font-size:clamp(2rem,5vw,3.6rem);margin-bottom:16px}
+.sub{color:var(--mu);font-size:1.15rem;max-width:560px}
+.hero{padding-top:150px;text-align:center;overflow:hidden}
+.hero .sub{margin:22px auto 32px}
+.hero:before{content:"";position:absolute;inset:-10% -10% auto;height:70%;background:radial-gradient(40% 50% at 30% 30%,rgba(46,229,157,.22),transparent),radial-gradient(40% 50% at 70% 40%,rgba(155,240,107,.15),transparent);filter:blur(30px);z-index:0}
+.hero .w{position:relative;z-index:1}
+.stage{position:relative;height:560px;margin-top:56px;display:flex;justify-content:center}
+.phone{width:270px;height:550px;border-radius:44px;background:#0B1220;border:8px solid #1d2738;box-shadow:0 40px 90px rgba(0,0,0,.45),inset 0 0 0 1px rgba(255,255,255,.08);position:relative;overflow:hidden;flex:none;text-align:left}
+.phone:before{content:"";position:absolute;top:8px;left:50%;transform:translateX(-50%);width:76px;height:22px;border-radius:99px;background:#000;z-index:5}
+.scr{position:absolute;inset:0;padding:46px 16px 16px;color:#EAF0F8;font-size:.78rem;display:flex;flex-direction:column;gap:10px;background:linear-gradient(180deg,#0C1730,#070C14);animation:fi .45s}
+@keyframes fi{from{opacity:0;transform:translateY(10px)}}
+.scr h5{font-size:.7rem;color:#8D9AB0;font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+.big{font-size:1.9rem;font-weight:800;letter-spacing:-.03em}
+.bal{border-radius:18px;padding:16px;background:var(--g);color:var(--ink)}
+.bal .big{color:var(--ink)}.bal small{opacity:.7}
+.row{display:flex;justify-content:space-between;align-items:center;padding:10px 12px;border-radius:12px;background:rgba(255,255,255,.06);gap:8px}
+.row b{font-weight:600}.row i{font-style:normal;color:#8D9AB0;font-size:.7rem;display:block}
+.pill{border-radius:99px;padding:3px 9px;background:rgba(155,240,107,.15);color:#9BF06B;font-size:.68rem;font-weight:700}
+.qr{height:44px;border-radius:12px;background:#fff;color:#06101C;display:flex;align-items:center;justify-content:center;font-weight:700}
+.bar{height:8px;border-radius:9px;background:rgba(255,255,255,.1);overflow:hidden}.bar u{display:block;height:100%;background:var(--g)}
+.chat{padding:10px 12px;border-radius:14px;background:rgba(255,255,255,.08);max-width:90%}
+.chat.me{align-self:flex-end;background:var(--g);color:var(--ink);font-weight:600}
+.tg{width:34px;height:20px;border-radius:99px;background:var(--g);position:relative;flex:none}.tg:after{content:"";position:absolute;right:3px;top:3px;width:14px;height:14px;border-radius:50%;background:#06101C}.tg.off{background:rgba(255,255,255,.15)}.tg.off:after{right:auto;left:3px;background:#8D9AB0}
+.fl{position:absolute;border-radius:16px;padding:12px 15px;background:color-mix(in srgb,var(--card) 80%,transparent);backdrop-filter:blur(14px);border:1px solid var(--bd);font-size:.82rem;box-shadow:0 20px 50px rgba(0,0,0,.25);animation:fy 6s ease-in-out infinite;text-align:left}
+.fl b{display:block;font-size:1rem}.fl span{color:var(--mu)}
+@keyframes fy{50%{transform:translateY(-14px)}}
+.dock{display:flex;gap:12px;flex-wrap:wrap;margin:30px 0 18px}
+.ap{width:64px;height:64px;padding:11px;border-radius:18px;background:#06100C;border:1px solid var(--bd);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.85rem;cursor:pointer;transition:.25s;color:var(--tx);font-family:inherit}
+.ap:hover{transform:translateY(-6px) scale(1.08)}
+.ap.on{border-color:var(--cy);box-shadow:0 12px 30px rgba(46,229,157,.45);transform:translateY(-6px)}.ap svg,.t .ic svg{width:100%;height:100%}
+.split{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center}
+#dt{font-size:1.05rem;color:var(--mu);min-height:96px;max-width:480px}
+#dn{font-size:1.7rem;font-weight:800;letter-spacing:-.03em;margin-bottom:6px}
+.paybox{background:var(--bg2);border-radius:36px;padding:70px 20px;overflow:hidden;position:relative;display:flex;justify-content:center;gap:0}
+.tap{position:relative;width:330px;height:430px}
+.tap .phone{position:absolute;right:0;top:0;transform:scale(.78);transform-origin:top right}
+.crd{position:absolute;left:0;top:150px;width:210px;height:130px;border-radius:18px;background:var(--g);color:var(--ink);padding:16px;font-weight:800;box-shadow:0 20px 50px rgba(46,229,157,.35);animation:tp 5s ease-in-out infinite;z-index:3}
+.crd small{display:block;font-weight:600;opacity:.65;margin-top:60px}
+@keyframes tp{0%,15%{transform:translateX(-30px)}40%,75%{transform:translateX(70px)}100%{transform:translateX(-30px)}}
+.ok{display:flex;flex-direction:column;align-items:center;justify-content:center;flex:1;gap:12px}
+.ck{width:84px;height:84px;border-radius:50%;background:var(--g);display:flex;align-items:center;justify-content:center;animation:pop 5s infinite;color:var(--ink);font-size:2.4rem;font-weight:800}
+@keyframes pop{0%,35%{transform:scale(.3);opacity:0}45%{transform:scale(1.15);opacity:1}55%,80%{transform:scale(1);opacity:1}100%{opacity:0;transform:scale(.3)}}
+.rg{position:absolute;right:62px;top:190px;width:90px;height:90px;border-radius:50%;border:2px solid var(--cy);animation:rg 5s infinite;opacity:0;z-index:4}
+@keyframes rg{35%{opacity:.9;transform:scale(.6)}60%{opacity:0;transform:scale(2.2)}100%{opacity:0}}
+.steps{display:grid;gap:18px;margin-top:26px}.steps div{display:flex;gap:14px}.steps em{font-style:normal;flex:none;width:30px;height:30px;border-radius:50%;background:var(--g);color:var(--ink);font-weight:800;display:flex;align-items:center;justify-content:center;font-size:.85rem}
+.steps p{color:var(--mu)}.steps b{display:block;color:var(--tx)}
+.eco{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px;margin-top:40px}
+.t{background:var(--card);border:1px solid var(--bd);border-radius:24px;padding:20px 16px;text-align:center;transition:.3s}
+.t:hover{transform:translateY(-8px) rotate(-1deg);border-color:var(--cy)}
+.t .ic{width:64px;height:64px;padding:11px;border-radius:18px;background:#06100C;margin:0 auto 12px;box-shadow:0 8px 22px rgba(0,0,0,.25)}
+.t b{display:block}.t span{font-size:.78rem;color:var(--mu)}
+.lay{display:grid;gap:14px;margin-top:40px;perspective:900px}
+.ly{border-radius:22px;padding:26px 28px;border:1px solid var(--bd);background:var(--card);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;transition:.4s;transform:rotateX(18deg)}
+.ly:hover{transform:rotateX(0) scale(1.02);border-color:var(--cy)}
+.ly b{font-size:1.2rem}.ly p{color:var(--mu);max-width:560px}
+.ly:nth-child(1){margin:0 6%}.ly:nth-child(2){margin:0 3%}
+.cta{text-align:center;background:var(--bg2);border-radius:40px;padding:90px 20px;margin:0 16px;overflow:hidden;position:relative}
+.cta:before{content:"";position:absolute;inset:auto -10% -60% -10%;height:80%;background:radial-gradient(50% 60% at 50% 100%,rgba(46,229,157,.3),transparent)}
+.cta>*{position:relative}
+footer{padding:50px 0 40px;color:var(--mu);font-size:.85rem;border-top:1px solid var(--bd);margin-top:80px}
+footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:18px}
+.rv{opacity:0;transform:translateY(34px);transition:1s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+@media(max-width:820px){nav{display:none}.split{grid-template-columns:1fr;gap:36px}.fl{display:none}section{padding:80px 0}.stage{height:520px}.paybox{padding:50px 0}.tap{transform:scale(.82);transform-origin:center top;margin-bottom:-60px}}
+.ch{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}.ch i{font-style:normal;font-size:.72rem;padding:4px 10px;border-radius:99px;border:1px solid var(--bd);color:var(--mu)}
+
+.rings{position:relative;width:min(420px,88vw);aspect-ratio:1;margin:30px auto 0}
+.rings i{position:absolute;border-radius:50%;border:1px solid var(--bd);display:flex;justify-content:center;padding-top:12px;font-style:normal;font-size:.8rem;color:var(--mu);text-align:center}
+.rings i:nth-child(1){inset:0}.rings i:nth-child(2){inset:17%;background:rgba(46,229,157,.07)}.rings i:nth-child(3){inset:34%;background:var(--g);color:var(--ink);font-weight:800;align-items:center;padding:0}
+.lad{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:36px}
+.lc{background:var(--card);border:1px solid var(--bd);border-radius:24px;padding:24px;position:relative}.lc.hl{border-color:var(--cy);box-shadow:0 14px 40px rgba(46,229,157,.2)}
+.lc b{font-size:1.1rem;display:block;margin-bottom:6px}.lc p{color:var(--mu);font-size:.92rem}.lc .pill{position:absolute;top:16px;right:16px}
+</style>
+</head>
+<body>
+<header><div class="w"><a href="#" class="lg"><svg width="30" height="30" viewBox="0 0 200 200"><path d="M130 30 C70 30 40 70 40 100 C40 150 80 175 120 165" fill="none" stroke="#2EE59D" stroke-width="28" stroke-linecap="round"/> <path d="M100 55 C140 55 160 85 155 115" fill="none" stroke="#2EE59D" stroke-width="24" stroke-linecap="round"/> <rect x="88" y="40" width="20" height="130" rx="4" fill="#2EE59D"/> <circle cx="155" cy="70" r="28" fill="#2A3038"/> <rect x="143" y="58" width="24" height="24" rx="2" fill="none" stroke="#FFFFFF" stroke-width="3" transform="rotate(45 155 70)"/> <rect x="148" y="63" width="14" height="14" fill="#2EE59D" transform="rotate(45 155 70)"/></svg>EKTAI <span class="gt">FinOS</span></a>
+<nav><a href="#apps">Apps</a><a href="#pay">Pay</a><a href="#own">Assets</a><a href="#eco">Ecosystem</a><a href="#kernel">Architecture</a></nav><a href="#join" class="btn">Early access</a></div></header>
+
+<section class="hero"><div class="w">
+<div class="eb">The operating system for money</div>
+<h1>Your money,<br><span class="gt">finally one system.</span></h1>
+<p class="sub">One identity. Every account you allow. A desktop of apps for paying, banking and running your company. Built in Bangladesh, designed for the world.</p>
+<a href="#join" class="btn">Get early access</a> <a href="#apps" class="btn o">See the apps</a>
+<div class="stage">
+<div class="fl" style="left:4%;top:90px"><span>Paid · Bangla QR</span><b>৳1,250</b></div>
+<div class="fl" style="right:4%;top:170px;animation-delay:-2s"><span>AI picked the cheapest route</span><b>Fee ৳0</b></div>
+<div class="fl" style="left:10%;bottom:70px;animation-delay:-4s"><span>Net worth</span><b>৳8,42,500</b></div>
+<div class="phone"><div class="scr"><h5>Good evening</h5><div class="bal"><small>Total balance</small><div class="big">৳1,86,240</div><small>Across 3 institutions</small></div><div class="qr">Scan Bangla QR</div><h5>Today</h5><div class="row"><div><b>Tea Corner</b><i>QR payment</i></div>−৳120</div><div class="row"><div><b>Salary</b><i>Bank transfer</i></div><span class="pill">+৳55,000</span></div><div class="row"><div><b>Electricity</b><i>Auto-paid by rule</i></div>−৳1,840</div></div></div>
+</div></div></section>
+
+<section id="apps"><div class="w split">
+<div class="rv"><div class="eb">Apps</div><h2>A desktop for your finances.</h2><p class="sub">Tap an app. Each one is simple on its own, and all of them share one identity and one security layer.</p>
+<div class="dock" id="dock"></div><div id="dn"></div><p id="dt"></p></div>
+<div class="rv" style="display:flex;justify-content:center"><div class="phone"><div class="scr" id="scr"></div></div></div>
+</div></section>
+
+<section id="pay"><div class="w"><div class="paybox rv">
+<div class="tap"><div class="crd">EKTAI<small>•••• 4821</small></div><div class="rg"></div>
+<div class="phone"><div class="scr"><h5>EKTAI Pay</h5><div class="ok"><div class="ck">✓</div><div class="big">৳1,250</div><div style="color:#8D9AB0">Paid to Bazar Fresh</div></div></div></div></div>
+<div style="max-width:380px;align-self:center;margin-left:30px"><div class="eb">Pay</div><h2>Tap. Scan. Done.</h2><p class="sub" style="font-size:1rem">Pay by QR or tap, from the best source, with no choices to make.</p>
+<div class="steps"><div><em>1</em><p><b>Pick nothing</b>AI chooses the account with the lowest fee.</p></div><div><em>2</em><p><b>Confirm</b>Face or fingerprint. That’s it.</p></div><div><em>3</em><p><b>Proof</b>Instant receipt in your dashboard.</p></div></div></div>
+</div></div></section>
+
+<section id="own"><div class="w split"><div class="rv"><div class="eb">Pay from assets</div><h2>Spend what you own.</h2><p class="sub">Own land, a flat or shares but no cash on hand? Pay against what you own, through partner banks and lenders.</p><p style="margin-top:18px"><span class="pill">With partners · coming soon</span></p>
+<div class="steps"><div><em>1</em><p><b>Add your assets</b>Land, property, shares in one list.</p></div><div><em>2</em><p><b>Verify value</b>A partner institution confirms the value.</p></div><div><em>3</em><p><b>Pay</b>Even without cash, against your assets.</p></div></div></div>
+<div class="rv" style="display:flex;justify-content:center"><div class="phone"><div class="scr"><h5>My assets</h5><div class="row"><div><b>Land, Gulshan</b><i>Verified</i></div>1.2 crore</div><div class="row"><div><b>Flat, Dhanmondi</b><i>Verified</i></div>85 lakh</div><div class="row"><div><b>Shares</b><i>Verified</i></div>6.4 lakh</div><div class="bal"><small>Spendable</small><div class="big">৳45,000</div></div><div class="qr">Pay now</div><small style="color:#8D9AB0;text-align:center">Partner lender · coming soon</small></div></div></div></div></section>
+
+<section id="eco"><div class="w"><div class="rv"><div class="eb">Ecosystem</div><h2>FinOS and fifteen products.<br>One foundation.</h2><p class="sub">Every product is independent, and all of them share the same identity, ledger abstraction, AI and APIs.</p></div>
+<div class="eco rv" id="eco-g"></div></div></section>
+
+<section id="kernel"><div class="w"><div class="rv"><div class="eb">Architecture</div><h2>A kernel, not a pile of apps.</h2><p class="sub">Your bank keeps your money and your records. FinOS orchestrates on top, with permissions you control and an audit trail for every action.</p></div>
+<div class="lay rv"><div class="ly"><div><b>Experience layer</b><p>Pay, Asset, Business, Bank, Exchange and every other app you touch.</p><div class="ch"><i>Pay</i><i>Asset</i><i>Bank</i><i>Exchange</i><i>Business</i><i>Finverse</i></div></div><span class="pill">Apps</span></div>
+<div class="ly"><div><b>Intelligence kernel</b><p>Copilot, agents and a decision engine that route money, spot risk and automate chores. Agents act inside strict limits.</p><div class="ch"><i>AI agents</i><i>Decision engine</i><i>Orchestration</i></div></div><span class="pill">AI</span></div>
+<div class="ly"><div><b>Financial kernel</b><p>Identity and access, ledger abstraction, settlement, policy, events and risk, with partners handling regulated services.</p><div class="ch"><i>Unified ledger</i><i>Identity &amp; access</i><i>Asset registry</i><i>Transaction engine</i><i>Settlement engine</i><i>Policy engine</i><i>Event &amp; data</i><i>Risk engine</i></div></div><span class="pill">Core</span></div><div class="ly"><div><b>Security foundation</b><p>Built for tomorrow’s cyber threats, with post-quantum cryptography on the roadmap.</p><div class="ch"><i>Quantum-ready</i><i>Encryption</i><i>Audit trail</i></div></div><span class="pill">Secure</span></div></div></div></section>
+
+<section id="glob"><div class="w split"><div class="rv"><div class="eb">Global</div><h2>Starts in Bangladesh. Built for the world.</h2><p class="sub">Web3 and digital-asset features switch on only where regulation allows. Every region follows its own rules.</p></div>
+<div class="rings rv"><i><span>World · future</span></i><i><span>Region · next</span></i><i><span>Bangladesh</span></i></div></div></section>
+<section id="who"><div class="w"><div class="rv"><div class="eb">Who it’s for</div><h2>From individuals to governments.</h2></div><div class="lad rv">
+<div class="lc"><b>Individuals</b><p>Every account and asset in one app.</p></div><div class="lc hl"><span class="pill">Start here</span><b>SMEs</b><p>Invoices, payroll, cash flow and loan readiness.</p></div><div class="lc"><span class="pill">Later</span><b>Enterprises</b><p>Treasury, payouts and APIs.</p></div><div class="lc"><span class="pill">Later</span><b>Government</b><p>Subsidies, tax and service payments, transparently.</p></div></div></div></section>
+
+<section id="join" style="padding-top:20px"><div class="cta rv"><div class="eb">Early access</div><h2>Be among the first<br>on <span class="gt">FinOS</span>.</h2><p class="sub" style="margin:0 auto 30px">Join the list for the pilot launch in Bangladesh.</p><a class="btn" href="mailto:hello@ektai.it.com?subject=FinOS%20early%20access">Join the early access list</a></div></section>
+
+<footer><div class="w"><div>© 2026 EKTAI. FinOS and product names are proposed brand marks. Illustrative screens, not live data.</div><div>Bangladesh first. Global by design.</div></div></footer>
+
+<script>
+const A={
+Pay:["Pay","Scan Bangla QR, tap, or send money. AI picks the cheapest, fastest source.",`<h5>Pay</h5><div class="bal"><small>Available</small><div class="big">৳1,86,240</div></div><div class="qr">Scan Bangla QR</div><div class="row"><b>Send money</b><span class="pill">Instant</span></div><div class="row"><b>Pay bills</b>3 due</div>`],
+Asset:["Asset","Everything you own in one view: accounts, investments, property and digital assets.",`<h5>Net worth</h5><div class="big">৳8,42,500</div><svg viewBox="0 0 220 70"><defs><linearGradient id="s" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2EE59D"/><stop offset="1" stop-color="#9BF06B"/></linearGradient></defs><path d="M0 60 L30 50 L60 54 L90 34 L120 40 L150 20 L190 24 L220 6" fill="none" stroke="url(#s)" stroke-width="3" stroke-linecap="round"/></svg><div class="row"><b>Cash</b>45%</div><div class="bar"><u style="width:45%"></u></div><div class="row"><b>Investments</b>35%</div><div class="bar"><u style="width:35%"></u></div><div class="row"><b>Other</b>20%</div><div class="bar"><u style="width:20%"></u></div>`],
+Bank:["Bank","Connect the accounts you choose. Balances stay with your bank, and you see them all here.",`<h5>Linked accounts</h5><div class="row"><div><b>Savings</b><i>Bank ••4821</i></div>৳92,400</div><div class="row"><div><b>Current</b><i>Bank ••1190</i></div>৳38,640</div><div class="row"><div><b>Mobile wallet</b><i>MFS ••7702</i></div>৳55,200</div><div class="row"><b>+ Link account</b><span class="pill">Secure</span></div>`],
+Business:["Business","Invoices, payroll and treasury for your company, in the same app as your personal money.",`<h5>Business</h5><div class="bal"><small>Treasury</small><div class="big">৳24,60,000</div></div><div class="row"><div><b>Invoice #1042</b><i>Paid by Nova Ltd</i></div><span class="pill">Paid</span></div><div class="row"><div><b>Payroll · Dec</b><i>12 people</i></div>Ready</div><div class="qr">Run payroll</div>`],
+AI:["AI Copilot","Ask in plain language. Agents act only within the limits you set, and ask you first when it matters.",`<h5>Copilot</h5><div class="chat me">Pay rent from the cheapest source</div><div class="chat">Using Bank ••4821. Fee ৳0, arrives now. Confirm?</div><div class="chat me">Yes</div><div class="chat">Done. ৳18,000 sent. Receipt saved.</div><div class="row"><b>Agent limit</b>৳20,000/day</div>`],
+Identity:["Identity","One verified identity. You decide what each app, bank or agent can see and do.",`<h5>Your identity</h5><div class="bal"><small>Verified</small><div class="big">Rahim A.</div><small>KYC complete</small></div><div class="row"><b>Share balance</b><div class="tg"></div></div><div class="row"><b>Allow agents</b><div class="tg"></div></div><div class="row"><b>Share with lender</b><div class="tg off"></div></div>`]};
+const IC={"finos": "<path d=\"M130 30 C70 30 40 70 40 100 C40 150 80 175 120 165\" fill=\"none\" stroke=\"#2EE59D\" stroke-width=\"28\" stroke-linecap=\"round\"/> <path d=\"M100 55 C140 55 160 85 155 115\" fill=\"none\" stroke=\"#2EE59D\" stroke-width=\"24\" stroke-linecap=\"round\"/> <rect x=\"88\" y=\"40\" width=\"20\" height=\"130\" rx=\"4\" fill=\"#2EE59D\"/> <circle cx=\"155\" cy=\"70\" r=\"28\" fill=\"#2A3038\"/> <rect x=\"143\" y=\"58\" width=\"24\" height=\"24\" rx=\"2\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"3\" transform=\"rotate(45 155 70)\"/> <rect x=\"148\" y=\"63\" width=\"14\" height=\"14\" fill=\"#2EE59D\" transform=\"rotate(45 155 70)\"/>", "pay": "<path d=\"M40 100 A60 60 0 1 1 100 160\" fill=\"none\" stroke=\"#2EE59D\" stroke-width=\"26\" stroke-linecap=\"round\"/> <polygon points=\"95,70 145,100 95,130\" fill=\"#2EE59D\"/> <circle cx=\"150\" cy=\"60\" r=\"16\" fill=\"#2A3038\"/>", "asset": "<path d=\"M50 130 A55 55 0 0 1 150 130\" fill=\"none\" stroke=\"#2EE59D\" stroke-width=\"14\" stroke-linecap=\"round\"/> <path d=\"M62 118 A42 42 0 0 1 138 118\" fill=\"none\" stroke=\"#2EE59D\" stroke-width=\"12\" stroke-linecap=\"round\"/> <path d=\"M74 106 A30 30 0 0 1 126 106\" fill=\"none\" stroke=\"#2EE59D\" stroke-width=\"10\" stroke-linecap=\"round\"/> <circle cx=\"155\" cy=\"55\" r=\"16\" fill=\"#2A3038\"/>", "bank": "<path d=\"M40 90 A60 60 0 0 1 160 90\" fill=\"none\" stroke=\"#2EE59D\" stroke-width=\"22\" stroke-linecap=\"round\"/> <rect x=\"62\" y=\"100\" width=\"14\" height=\"50\" rx=\"2\" fill=\"#2EE59D\"/> <rect x=\"93\" y=\"88\" width=\"14\" height=\"62\" rx=\"2\" fill=\"#2EE59D\"/> <rect x=\"124\" y=\"100\" width=\"14\" height=\"50\" rx=\"2\" fill=\"#2EE59D\"/> <circle cx=\"158\" cy=\"55\" r=\"14\" fill=\"#2A3038\"/>", "exchange": "<path d=\"M40 70 A50 50 0 0 1 160 70\" fill=\"none\" stroke=\"#2EE59D\" stroke-width=\"20\" stroke-linecap=\"round\"/> <path d=\"M40 130 A50 50 0 0 0 160 130\" fill=\"none\" stroke=\"#2EE59D\" stroke-width=\"20\" stroke-linecap=\"round\"/> <circle cx=\"48\" cy=\"100\" r=\"14\" fill=\"#2A3038\"/> <circle cx=\"152\" cy=\"100\" r=\"14\" fill=\"#2A3038\"/>", "business": "<path d=\"M45 70 A55 55 0 1 1 45 140\" fill=\"none\" stroke=\"#2EE59D\" stroke-width=\"22\" stroke-linecap=\"round\"/> <rect x=\"70\" y=\"85\" width=\"55\" height=\"8\" rx=\"2\" fill=\"#2EE59D\"/> <rect x=\"70\" y=\"102\" width=\"55\" height=\"8\" rx=\"2\" fill=\"#2EE59D\"/> <rect x=\"70\" y=\"119\" width=\"40\" height=\"8\" rx=\"2\" fill=\"#2EE59D\"/> <circle cx=\"155\" cy=\"60\" r=\"14\" fill=\"#2A3038\"/>", "ai": "<path d=\"M50 100 A50 50 0 1 1 150 100 A50 50 0 1 1 50 100\" fill=\"none\" stroke=\"#2EE59D\" stroke-width=\"20\"/> <circle cx=\"100\" cy=\"60\" r=\"12\" fill=\"#2A3038\"/> <circle cx=\"62\" cy=\"130\" r=\"12\" fill=\"#2A3038\"/> <circle cx=\"138\" cy=\"130\" r=\"12\" fill=\"#2A3038\"/>", "insure": "<path d=\"M40 120 A60 50 0 0 1 160 120\" fill=\"none\" stroke=\"#2EE59D\" stroke-width=\"24\" stroke-linecap=\"round\"/> <rect x=\"48\" y=\"118\" width=\"104\" height=\"16\" rx=\"3\" fill=\"#2EE59D\"/> <circle cx=\"155\" cy=\"70\" r=\"14\" fill=\"#2A3038\"/>", "credit": "<path d=\"M40 140 A60 60 0 0 1 140 50\" fill=\"none\" stroke=\"#2EE59D\" stroke-width=\"24\" stroke-linecap=\"round\"/> <polygon points=\"120,40 155,55 125,70\" fill=\"#2EE59D\"/> <circle cx=\"155\" cy=\"100\" r=\"14\" fill=\"#2A3038\"/>", "global": "<circle cx=\"100\" cy=\"100\" r=\"62\" fill=\"none\" stroke=\"#2EE59D\" stroke-width=\"22\"/> <line x1=\"100\" y1=\"40\" x2=\"100\" y2=\"160\" stroke=\"#2EE59D\" stroke-width=\"10\" stroke-linecap=\"round\"/> <circle cx=\"155\" cy=\"55\" r=\"14\" fill=\"#2A3038\"/>", "finverse": "<circle cx=\"75\" cy=\"100\" r=\"42\" fill=\"none\" stroke=\"#2EE59D\" stroke-width=\"20\"/> <circle cx=\"125\" cy=\"100\" r=\"42\" fill=\"none\" stroke=\"#2EE59D\" stroke-width=\"20\"/> <circle cx=\"155\" cy=\"55\" r=\"14\" fill=\"#2A3038\"/>", "identity": "<path d=\"M40 100 A60 60 0 1 1 100 160\" fill=\"none\" stroke=\"#2EE59D\" stroke-width=\"24\" stroke-linecap=\"round\"/> <rect x=\"88\" y=\"70\" width=\"18\" height=\"40\" rx=\"3\" fill=\"#2EE59D\"/> <circle cx=\"150\" cy=\"55\" r=\"14\" fill=\"#2A3038\"/>", "connect": "<circle cx=\"70\" cy=\"100\" r=\"40\" fill=\"none\" stroke=\"#2EE59D\" stroke-width=\"20\"/> <circle cx=\"130\" cy=\"100\" r=\"40\" fill=\"none\" stroke=\"#2EE59D\" stroke-width=\"20\"/> <circle cx=\"100\" cy=\"100\" r=\"12\" fill=\"#2A3038\"/>", "treasury": "<path d=\"M40 70 A60 40 0 0 1 160 70\" fill=\"none\" stroke=\"#2EE59D\" stroke-width=\"20\" stroke-linecap=\"round\"/> <rect x=\"55\" y=\"110\" width=\"16\" height=\"40\" rx=\"2\" fill=\"#2EE59D\"/> <rect x=\"92\" y=\"90\" width=\"16\" height=\"60\" rx=\"2\" fill=\"#2EE59D\"/> <rect x=\"129\" y=\"70\" width=\"16\" height=\"80\" rx=\"2\" fill=\"#2EE59D\"/> <circle cx=\"155\" cy=\"45\" r=\"12\" fill=\"#2A3038\"/>", "learn": "<path d=\"M100 40 L100 160\" stroke=\"#2EE59D\" stroke-width=\"10\" stroke-linecap=\"round\"/> <path d=\"M100 40 A55 55 0 0 0 50 140\" fill=\"none\" stroke=\"#2EE59D\" stroke-width=\"20\" stroke-linecap=\"round\"/> <path d=\"M100 40 A55 55 0 0 1 150 140\" fill=\"none\" stroke=\"#2EE59D\" stroke-width=\"20\" stroke-linecap=\"round\"/> <circle cx=\"155\" cy=\"55\" r=\"14\" fill=\"#2A3038\"/>", "quantum": "<circle cx=\"100\" cy=\"100\" r=\"14\" fill=\"#2EE59D\"/> <ellipse cx=\"100\" cy=\"100\" rx=\"62\" ry=\"24\" fill=\"none\" stroke=\"#2EE59D\" stroke-width=\"10\" transform=\"rotate(30 100 100)\"/> <ellipse cx=\"100\" cy=\"100\" rx=\"62\" ry=\"24\" fill=\"none\" stroke=\"#2EE59D\" stroke-width=\"10\" transform=\"rotate(-30 100 100)\"/> <circle cx=\"155\" cy=\"55\" r=\"12\" fill=\"#2A3038\"/>"};const ico=k=>`<svg viewBox="0 0 200 200" aria-hidden="true">${IC[k]}</svg>`;
+const KEY={Pay:'pay',Asset:'asset',Bank:'bank',Business:'business',AI:'ai',Identity:'identity'};
+const dock=document.getElementById('dock'),scr=document.getElementById('scr');
+function sel(k){document.querySelectorAll('.ap').forEach(b=>b.classList.toggle('on',b.dataset.k===k));scr.style.animation='none';scr.offsetHeight;scr.style.animation='';scr.innerHTML=A[k][2];document.getElementById('dn').textContent=A[k][0];document.getElementById('dt').textContent=A[k][1]}
+Object.keys(A).forEach(k=>{const b=document.createElement('button');b.className='ap';b.dataset.k=k;b.innerHTML=ico(KEY[k]);b.setAttribute('aria-label',A[k][0]);b.onclick=()=>sel(k);dock.appendChild(b)});
+sel('Pay');
+const P=[["finos", "FinOS", "The financial operating system"], ["pay", "Pay", "Money that moves"], ["asset", "Asset", "See what you hold"], ["bank", "Bank", "Your account, open"], ["exchange", "Exchange", "Trade without leaving"], ["business", "Business", "Run the books"], ["ai", "AI", "A mind on the money"], ["insure", "Insure", "Protected by default"], ["credit", "Credit", "Credit that grows"], ["global", "Global", "Money without borders"], ["finverse", "Finverse", "A chain you can read"], ["identity", "Identity", "Access, verified"], ["connect", "Connect", "Everything joined"], ["treasury", "Treasury", "The reserve, visible"], ["learn", "Learn", "Learn the system"], ["quantum", "Quantum", "The next rail"]];
+document.getElementById('eco-g').innerHTML=P.map(p=>`<div class="t"><div class="ic">${ico(p[0])}</div><b>${p[1]}</b><span>${p[2]}</span></div>`).join('');
+const io=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('in')),{threshold:.15});
+document.querySelectorAll('.rv').forEach(n=>io.observe(n));
+</script>
+</body>
 </html>
